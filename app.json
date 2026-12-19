@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Lucky Gold Chit",
+    "slug": "lucky-gold-chit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.luckygoldfinance.chit",
+      "versionCode": 1
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
